@@ -39,7 +39,7 @@
 
 - 🏢 **Currently Building:** [StaySync (staysync.io)](https://staysync.io) at **StaySyncLabs** — Web, Android & iOS campus infrastructure
 - ⚙️ **Focus Areas:** Scalable Full-Stack Systems, Distributed Backend Architecture, Cross-Platform Mobile, and Applied AI
-- 🌐 **Connect:** [staysync.io/about](https://staysync.io/about) · [LinkedIn](https://www.linkedin.com/in/karthik-gurram/) · [Portfolio](https://gurramkarthik.vercel.app)
+- 🌐 **Connect:** [staysync.io/about](https://staysync.io/about) · [LinkedIn](https://www.linkedin.com/in/gurramkarthiknetha) · [Portfolio](https://gurramkarthik.vercel.app)
 
 ---
 
