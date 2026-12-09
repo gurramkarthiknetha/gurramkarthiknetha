@@ -1,36 +1,47 @@
-
-<a href="https://gurramkarthik.vercel.app" target="_blank" title="My Portfolio" alt="My Portfolio">
+<a href="https://staysync.io/about" target="_blank" title="Karthik Gurram - Founder & CTO, StaySyncLabs" alt="Karthik Gurram - Founder & CTO, StaySyncLabs">
  <img src="./Gurram Karthik.png" width="100%" height="auto" />
 </a>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=4000&pause=1000&color=5A1677&center=true&vCenter=true&width=850&lines=Welcome+to+my+GitHub!;I+am+a+Machine+Learning+Enthusiast;Web+Developer;Open+Source+Contributor;App+Developer;DSA+Enthusiast;GSoC+Enthusiast" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=4000&pause=1000&color=5A1677¢er=true&vCenter=true&width=850&lines=Hi%2C+I'm+Karthik+Gurram!;Founder+%26+CTO+%40+StaySyncLabs;Building+StaySync+(4%2C000%2B+Users);Full-Stack+%26+Distributed+Systems+Architect;Applied+AI+%26+Open+Source+Contributor" alt="Typing SVG" />
   </a>
-</div></a>
-
+</div>
 
 <hr/>
 
 <div align="center">
 
-<!-- ![Profile views](https://gpvc.arturio.dev/gurramkarthiknetha) -->
 ![](https://komarev.com/ghpvc/?username=gurramkarthiknetha&label=PROFILE+VIEWS&style=for-the-badge)
-<a href="https://www.linkedin.com/in/gurramkarthiknetha/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn_Profile_Views-175-0A66C2?style=for-the-badge&logo=linkedin&logoColor=fff" alt="LinkedIn Profile Views">
+<a href="https://staysync.io/about" target="_blank">
+  <img src="https://img.shields.io/badge/StaySyncLabs-Founder_%26_CTO-4F46E5?style=for-the-badge&logo=vercel&logoColor=fff" alt="Founder & CTO at StaySyncLabs" />
 </a>
-<a href="https://www.linkedin.com/in/gurramkarthiknetha/" target="_blank"><img src="https://img.shields.io/static/v1?label=&message=LinkedIn&color=0A66C2&style=for-the-badge&logo=linkedin&logoColor=fff" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/karthik-gurram/" target="_blank">
+  <img src="https://img.shields.io/static/v1?label=&message=LinkedIn&color=0A66C2&style=for-the-badge&logo=linkedin&logoColor=fff" alt="LinkedIn" />
+</a>
 <a href="https://x.com/KarthikGurram22" target="_blank">
-  <img src="https://img.shields.io/static/v1?label=&message=Twitter&color=1DA1F2&style=for-the-badge&logo=twitter&logoColor=fff" alt="Twitter">
+  <img src="https://img.shields.io/static/v1?label=&message=Twitter&color=1DA1F2&style=for-the-badge&logo=twitter&logoColor=fff" alt="Twitter" />
 </a>
-<a href="http://github.com/dormMateOS" target="_blank">
-  <img src="https://img.shields.io/static/v1?label=&message=Organization&color=181717&style=for-the-badge&logo=github&logoColor=fff" alt="GitHub Organization">
+<a href="https://github.com/StaySyncLabs" target="_blank">
+  <img src="https://img.shields.io/static/v1?label=&message=StaySyncLabs&color=181717&style=for-the-badge&logo=github&logoColor=fff" alt="StaySyncLabs GitHub Organization" />
 </a>
-
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=squarespace&logoColor=fff)](https://gurramkarthik.vercel.app)
+<a href="https://gurramkarthik.vercel.app" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=squarespace&logoColor=fff" alt="Portfolio" />
+</a>
 
 </div>
+
+<br/>
+
+### 🚀 About Me
+
+**Gurram Karthik**  is the **Founder & Chief Technology Officer (CTO) of [StaySyncLabs](https://staysync.io/about)**, leading product vision, distributed system architecture, and end-to-end engineering for **[StaySync](https://staysync.io)**—a full-stack web and mobile hostel management platform serving **4,000+ active users** across institutional campuses.
+
+- 🏢 **Currently Building:** [StaySync (staysync.io)](https://staysync.io) at **StaySyncLabs** — Web, Android & iOS campus infrastructure
+- ⚙️ **Focus Areas:** Scalable Full-Stack Systems, Distributed Backend Architecture, Cross-Platform Mobile, and Applied AI
+- 🌐 **Connect:** [staysync.io/about](https://staysync.io/about) · [LinkedIn](https://www.linkedin.com/in/karthik-gurram/) · [Portfolio](https://gurramkarthik.vercel.app)
+
+---
 
 ## 💻 Coding Profiles & Stats
 <div align="center">
@@ -226,6 +237,7 @@
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=000&style=for-the-badge)
 
 ---
+
 ## 🐍 GitHub Contribution Graph
 <div align="center">
   <picture>
