@@ -3,9 +3,9 @@
 </a>
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=4000&pause=1000&color=5A1677¢er=true&vCenter=true&width=850&lines=Hi%2C+I'm+Karthik+Gurram!;Founder+%26+CTO+%40+StaySyncLabs;Building+StaySync+(4%2C000%2B+Users);Full-Stack+%26+Distributed+Systems+Architect;Applied+AI+%26+Open+Source+Contributor" alt="Typing SVG" />
-  </a>
+  <img src="https://img.shields.io/badge/Founder_%26_CTO-%40StaySyncLabs-4F46E5?style=for-the-badge" alt="Founder & CTO @StaySyncLabs" />
+  <img src="https://img.shields.io/badge/Building-StaySync_(4%2C000%2B_Users)-10B981?style=for-the-badge" alt="Building StaySync" />
+  <img src="https://img.shields.io/badge/Distributed_Systems_%26_AI-0F172A?style=for-the-badge" alt="Distributed Systems & AI" />
 </div>
 
 <hr/>
